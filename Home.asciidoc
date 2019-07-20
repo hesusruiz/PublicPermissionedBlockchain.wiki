@@ -241,7 +241,7 @@ of the the principles of the governance of the blockchain as a Common-Pool Resou
 The subject is too complex to be thoroughly treated in a reduced space, but @Fig:onchain describes
 a summary of an example of on-chain governance of the blockchain network.
 
-[.right]
+[.thumb]
 .On-chain governance of consensus nodes
 image::OnChainConsensus.jpg[On-chain governance of Consensus set,scaledwidth=100.0%]
 
