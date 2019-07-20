@@ -2,6 +2,9 @@
 Jesus Ruiz <hesus.ruiz@gmail.com>
 :toc:
 :numbered:
+:bibtex-file: bibliography.bib
+:bibtex-order: alphabetical
+:bibtex-style: ieee
 
 == Introduction
 
@@ -210,7 +213,7 @@ that this network has for the rest of the participants (the so-called ``regular 
 
 The current Alastria network, Red T, uses _Istanbul Byzantine Fault Tolerance_ (IBFT) as consensus
 algorithm, which belongs to a family of PBFT consensus algorithms sharing many of the properties
-heavily discussed and formally proven during the last decades [@castroPracticalByzantineFault1999],
+heavily discussed and formally proven during the last decades [@castroPracticalByzantineFault1999], <<castroPracticalByzantineFault1999>>
 and its properties are very well known.
 
 When applied to the blockchain, the PBFT variants comply with the *Robustness property*
@@ -253,4 +256,7 @@ stopping the node from participating in the consensus execution. If the owner is
 continue participating, a manual process (off-chain governance) is required, with sufficient
 explanation and justification to the other members in order to be accepted again.
 
+[bibliography]
 == References
+
+- [[[castroPracticalByzantineFault1999]]] M. Castro and B. Liskov, “Practical Byzantine Fault Tolerance,” Proceedings ofthe Third Symposium on Operating Systems Design and Implementation, New Orleans, USA, February 1999, no. February, pp. 173–186, 1999.
