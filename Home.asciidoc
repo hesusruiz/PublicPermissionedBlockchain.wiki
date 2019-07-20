@@ -259,4 +259,4 @@ explanation and justification to the other members in order to be accepted again
 [bibliography]
 == References
 
-- [[[castroPracticalByzantineFault1999]]] M. Castro and B. Liskov, “Practical Byzantine Fault Tolerance,” Proceedings ofthe Third Symposium on Operating Systems Design and Implementation, New Orleans, USA, February 1999, no. February, pp. 173–186, 1999.
+- [[[castroPracticalByzantineFault1999, 1]]] M. Castro and B. Liskov, “Practical Byzantine Fault Tolerance,” Proceedings ofthe Third Symposium on Operating Systems Design and Implementation, New Orleans, USA, February 1999, no. February, pp. 173–186, 1999.
