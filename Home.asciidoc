@@ -1,4 +1,10 @@
-== Alastria as a Public-Permissioned blockchain network
+Public-Permissioned Blockchain Networks
+=======================================
+Jesus Ruiz <hesus.ruiz@gmail.com>
+:toc:
+:numbered:
+
+== Introduction
 
 Until now the words ``Public'' and ``Permissioned'' have been used as
 opposites, where ``Permissioned'' is seen as synonymous with
