@@ -19,8 +19,8 @@ Ethereum) and Private-Permissioned (aka Private Consortiums).
 
 A blockchain taxonomy representing the above can be seen in @Fig:taxon.
 
-image:assets/BlockchainTaxonomy.jpg[Blockchain
-taxonomy,scaledwidth=70.0%]
+.Blockchain taxonomy
+image::assets/BlockchainTaxonomy.jpg[Blockchain taxonomy,scaledwidth=70.0%]
 
 A Public-Permissioned blockchain network tries to obtain the best of both worlds, combining the
 permissioning from private consortiums with a decentralized governance model, in order to obtain
@@ -51,7 +51,8 @@ Indeed, there are public goods that do not require ``permissioning'' in order to
 those goods are scarce and subject to depletion if abused, then permissioning is required in order
 to ensure inclusion, fair access and usage and sustainability of the resource.
 
-image:assets/BestOfBoth.jpg[Best of both worlds,scaledwidth=70.0%]
+.Best of both worlds
+image::assets/BestOfBoth.jpg[Best of both worlds,scaledwidth=70.0%]
 
 === The Position of Alastria in the _Trust Continuum_
 
@@ -61,9 +62,11 @@ Public-Permissionless networks are more centralized than they are normally assum
 theoretical point of view, Alastria (and in general Public-Permissioned networks) can be positioned
 in the so-called _Trust Continuum_ as depicted in @Fig:countrynet and @Fig:differentproblems.
 
-image:assets/CountryBlockchain.jpg[A country blockchain network,scaledwidth=70.0%]
+.A country blockchain network
+image::assets/CountryBlockchain.jpg[A country blockchain network,scaledwidth=70.0%]
 
-image:assets/DifferentProblems.jpg[One Size Does Not Fit All,scaledwidth=70.0%]
+.Different problems need different solutions
+image::assets/DifferentProblems.jpg[One Size Does Not Fit All,scaledwidth=70.0%]
 
 == The Governance Model
 
@@ -109,7 +112,8 @@ goods, and is the most efficient for goods that have the property of subtractabi
 goods, but they share the difficulty of exclusion with public goods. This concept is represented in
 @Fig:cpr.
 
-image:assets/CommonPoolResources.jpg[Common-Pool Resources,scaledwidth=60.0%]
+.Common-Pool Resources
+image::assets/CommonPoolResources.jpg[Common-Pool Resources,scaledwidth=60.0%]
 
 === On-chain Governance complementing Off-chain Governance
 
@@ -236,7 +240,8 @@ of the the principles of the governance of the blockchain as a Common-Pool Resou
 The subject is too complex to be thoroughly treated in a reduced space, but @Fig:onchain describes
 a summary of an example of on-chain governance of the blockchain network.
 
-image:assets/OnChainConsensus.jpg[On-chain governance of Consensus set,scaledwidth=100.0%]
+.On-chain governance of consensus nodes
+image::assets/OnChainConsensus.jpg[On-chain governance of Consensus set,scaledwidth=100.0%]
 
 The following aspects can be observed:
 
